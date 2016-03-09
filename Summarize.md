@@ -37,4 +37,5 @@ ALGORITHM](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.176.6740&rep
 
 
 **Nortol VAD-CNG Algorithm**
+
 [http://spectrum.library.concordia.ca/7931/1/MQ91066.pdf](http://spectrum.library.concordia.ca/7931/1/MQ91066.pdf)
