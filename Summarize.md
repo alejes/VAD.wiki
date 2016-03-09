@@ -17,6 +17,4 @@
 ### Примеры реализации
 **G729:**
 
-[G729.m](https://github.com/pckben/vad/blob/master/code/G729.m)
-
-[G729b.m](https://github.com/pckben/vad/blob/ba1d39f4e549193071145e4871a186657414cff0/code/g729b.m)
+[G729.m](https://github.com/pckben/vad/blob/master/code/G729.m) / [G729b.m](https://github.com/pckben/vad/blob/ba1d39f4e549193071145e4871a186657414cff0/code/g729b.m)
