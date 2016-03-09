@@ -13,6 +13,10 @@
 
 Среди всех характеристик, Short-term Energy и zero-crossing rate из-за своей простоты использовались чаще. Однако, они сильно деградируют при наличии шумов.
 
+### Полезное
+Корпуса размеченных текстов [http://www.openslr.org/resources.php](http://www.openslr.org/resources.php)
+
+
 
 ### Примеры реализации
 **G729:**
