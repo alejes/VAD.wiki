@@ -13,6 +13,8 @@
 
 Среди всех характеристик, Short-term Energy и zero-crossing rate из-за своей простоты использовались чаще. Однако, они сильно деградируют при наличии шумов.
 
+Взято [отсюда](http://www.eurasip.org/Proceedings/Eusipco/Eusipco2009/contents/papers/1569192958.pdf)
+
 ### Полезное
 Корпуса размеченных текстов [http://www.openslr.org/resources.php](http://www.openslr.org/resources.php)
 
