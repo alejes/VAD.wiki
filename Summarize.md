@@ -12,3 +12,9 @@
 
 
 Среди всех характеристик, Short-term Energy и zero-crossing rate из-за своей простоты использовались чаще. Однако, они сильно деградируют при наличии шумов.
+
+
+### Примеры реализации
+**G729:**
+
+[https://github.com/pckben/vad/blob/master/code/G729.m](https://github.com/pckben/vad/blob/master/code/G729.m)
