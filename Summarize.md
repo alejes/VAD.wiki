@@ -39,3 +39,5 @@ ALGORITHM](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.176.6740&rep
 **Nortol VAD-CNG Algorithm**
 
 [http://spectrum.library.concordia.ca/7931/1/MQ91066.pdf](http://spectrum.library.concordia.ca/7931/1/MQ91066.pdf)
+
+Книга по теме  - [Speech, Hearing and Neural Network Models](https://books.google.ru/books?id=i_9cpw5jgVwC&pg=PA225&lpg=PA225&dq=dcp+cepstrum&source=bl&ots=bAoPhBsJ5J&sig=mb2qiErwE3Mzdbo38oX7C5SO4KQ&hl=ru&sa=X&ved=0ahUKEwisvLCkkcbLAhXqJZoKHS6WA_4Q6AEIHjAA#v=onepage&q=217&f=false)
