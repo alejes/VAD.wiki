@@ -8,5 +8,4 @@ simultaneously, this structure will be distorted. SAPVR
 takes the autocorrelation of the magnitude spectrum to detect
 the harmonic regularity. After this operation the maximal ratio
 between first valley and second peak in the autocorrelation is
-found1
-.
+found.
