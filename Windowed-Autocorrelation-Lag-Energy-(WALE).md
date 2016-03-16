@@ -8,16 +8,5 @@ Peak Amplitude metric.
 В автокорреляции, это проявляется в виде узора ’пилы’:
 ![пила](https://pp.vk.me/c627427/v627427398/4f4ee/cEkCyDMMorw.jpg) 
 
-Мотивация для оконного Автокорреляции
-Отставание Энергия, чтобы лучше запечатлеть эту структуру, приняв
-учетом короткого окна, где большая часть энергии должна
-быть концентрированным, когда сигнал озвучивается речью.
-
-
-However, the vocal tract introduces correlations and spreads out the energy somewhat. The signal decays rapidly
-after the glottal pulse and energy is concentrated in that region.
-In the autocorrelation, this manifests itself as a ’saw’ pattern
-seen in Figure 1(b). The motivation for the Windowed Autocorrelation
-Lag Energy is to better capture this structure by taking
-into account a short window where most of the energy should
-be concentrated when the signal is voiced speech.
+Преимущество Windowed Autocorrelation Lag Energy в том, что он лучше захватывает эту структуру, принимая во внимает,  короткое окно, в котором большая часть энергии должна
+быть концентрированным, когда в окне присутствует речь.
