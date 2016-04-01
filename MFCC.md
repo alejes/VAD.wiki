@@ -6,6 +6,8 @@
 
 ![intr4end](https://pp.vk.me/c628718/v628718398/50509/YAvKF7JB1ZU.jpg)
 
+from [итмо](https://isu.ifmo.ru/pls/apex/f?p=2005:0::DWNLD_F:NO::FILE:9916F6AC0AD4BDB0CA2DF830B0A90CEB)
+
 ![VAD](https://pp.vk.me/c630319/v630319398/30a6f/UH3eC3Pka6k.jpg)
 
 ![VAD2](https://pp.vk.me/c630319/v630319398/30a87/_7aqaqSByUg.jpg)
