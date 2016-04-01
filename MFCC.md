@@ -3,4 +3,5 @@
 
 ![VAD2](https://pp.vk.me/c630319/v630319398/30a87/_7aqaqSByUg.jpg)
 
+где d(x, y) - Любая метрика, например Minkowski distance 
 from [LOCAL_LINK](http://file:///F:/Users/Alexey/Downloads/wang2011.pdf)  [external](https://sci-hub.io/http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6009945#)
