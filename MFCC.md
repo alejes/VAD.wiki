@@ -3,4 +3,4 @@
 
 ![VAD2](https://pp.vk.me/c630319/v630319398/30a87/_7aqaqSByUg.jpg)
 
-from [LOCAL_LINK](file:///F:/Users/Alexey/Downloads/wang2011.pdf)
+from [LOCAL_LINK](F:/Users/Alexey/Downloads/wang2011.pdf)
